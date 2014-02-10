@@ -1,1 +1,1 @@
-Welcome to the PinegrowCommunity wiki!
+Coming soon, very soon. We're not just saying this. It is really coming soon. Not like those websites from 1990s that still say "Under construction".
