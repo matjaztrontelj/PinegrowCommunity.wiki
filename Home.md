@@ -1,3 +1,7 @@
+### Release Notes
+
+* [Version 1.082](Release-notes), 11. Feb 2014
+
 ### Pinegrow Plugins
 
 Plugin types:
