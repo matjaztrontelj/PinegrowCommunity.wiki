@@ -8,3 +8,33 @@ This release is an important step towards making Pinegrow into a solid visual we
 * Lots of bug fixes.
 
 Update is available for download on [pinegrow.com](http://pinegrow.com).
+
+### Version 1.08
+
+Added support for multiple frameworks. Bootstrap updated to 3.1. Html5 is now a proper framework with element attributes in properties. More frameworks coming. Page Actions renamed to Page. Bug fixes.
+
+### Version 1.07
+Tree panel is resizable, search in tree works better, many bug fixes. 3 day trial version can also save files.
+
+### Version 1.06
+
+This release has many improvements and bug fixes:
+* Works much faster, especially on medium / large sized pages. Try opening cnn.com, for example. 
+* More robust handling of CSS errors. Previous versions stopped parsing CSS/LESS file if syntax error was encountered (quite common in CSS files out there). Now, in case of an error, Pinegrow uses a simplified CSS parser instead of LESS parser and rules can be edited in CSS tab. 
+* Improved Drag & Drop. Another tool called Placer was added to assist with placing elements. Click on any element in LIB tab to activate it. Use placer to navigate the document and click on blue target marks to place element at that location. And just keep clicking to quickly place as many elements as you want. "Move with Placer" and "Clone with Placer" were added to Actions menu of the selected element. 
+* Pinegrow now runs an internal HTTP server on port 40000. When page is opened from the internet (with http:// protocol) and during the editing you add a local image to it (file:// protocol), the image is not shown due to file:// protocol security restrictions. In this case Pinegrow will serve the image through http:// via internal HTTP server and the image will show on the page. This is done automatically. For security reasons the server only supports images. 
+* 7 new videos about how to use Pinegrow were added. Check them out on http://pinegrow.com/#features 
+* Many bugs were fixed. Thanks to all who reported problems. 
+
+For the end - another beta feature: component export. This is the beginning of supporting components and templates in Pinegrow. Here's how it works: adding data-pg-component="name" attribute to any element will save the html of just this element in components/name.html file whenever the page is saved. 
+
+For example, we can add this to a sidebar section: 
+
+`<section class="sidebar" data-pg-component="sidebar">.. .lots of code...</section>` 
+
+Sidebar code (including the outer section tag) will be saved to components/sidebar.html from where you can include it into a template or a web app. We do this in Pinegrow: various dialogs are loaded as components with ajax calls. This lets us edit their content visually in Pinegrow and use them in the app without copy-pasting any code. 
+
+A page can have multiple components and components can be nested. If you're brave, you can try it out :)
+If you didn't yet get a Pinegrow license - features like components will be part of a higher priced developer edition. At the moment you can still get a special deal that will give you a free upgrade to developer edition once it is released.
+
+As always, we love to hear from you about what you're doing with Pinegrow, any problems you have with it or ideas for improvements.
