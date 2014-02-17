@@ -2,6 +2,10 @@
 
 * [Version 1.082](Release-notes), 11. Feb 2014
 
+### Working with Javascript
+
+[How to edit pages with JavaScript that modifies DOM](Working-with-JavaScript)
+
 ### Pinegrow Plugins
 
 Plugin types:
