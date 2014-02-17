@@ -1,3 +1,9 @@
+### Version 1.09
+
+* Up to now framework CSS files were ignored (for example bootstrap.css for Bootstrap) and were not shown in the CSS tab. The reason for that is that usually there is no need to edit these files directly. Now these CSS files are shown in the CSS tab but are disabled. When you enable such CSS file (by clicking on x icon or on its name) you can edit it just like other CSS files. Note that, since these files are usually big, this will have performance implications.
+* We switched form PayPal to Paddle for payment processing. They support both credit cards and PayPal.
+* Bug fixes.
+
 ### Version 1.082
 
 This release is an important step towards making Pinegrow into a solid visual web building foundation that can be easily extended by user or community developed plugins. What's new:
