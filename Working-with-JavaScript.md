@@ -5,7 +5,10 @@ For example, if you have Bootstrap tooltips on the page and you save the page wh
 A way around this is to disable any scripts that modify DOM when editing the page in Pinegrow.
 
 Use the code:
+```
+var isEdit = document.location.search.indexOf('pgedit=1') >= 0;
 
-`if(!window.pinegrow) {
+if(!isEdit) {
     //run the script because we're not in Pinegrow editor
-}`
+}
+```
