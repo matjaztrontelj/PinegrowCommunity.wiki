@@ -1,5 +1,6 @@
 ### Release Notes
 
+* [Version 1.09](Release-notes), 17. Feb 2014
 * [Version 1.082](Release-notes), 11. Feb 2014
 
 ### Working with Javascript
