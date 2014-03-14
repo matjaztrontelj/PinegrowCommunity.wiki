@@ -1,3 +1,37 @@
+### Version 1.10
+
+This release has lots of new features, improvements and bug fixes:
+
+#### Foundation 5
+
+Create and edit web pages with full range of Foundation 5 components. Drag them to the page or to the tree and control their behaviour with properties. Components that use Javascript are also supported. Page -> Refresh or Page -> Reload are usually required to activate changes related to Javascript.
+
+#### SASS export
+
+Whenever you save a stylesheet with variables and expressions, Pinegrow will save a .scss version along .less and .css files. Internally, Pinegrow still relies on LESS format for variables, functions and expressions. That means that you write variables with @ instead of $. Pinegrow converts LESS to SASS when you save the file, giving you a easy start for customising SASS files outside of Pinegrow. Note that at the moment, Pinegrow doesn't know how to read .scss files - it only exports them.
+
+#### Bootstrap Javascript components
+
+Modals, tabs with panes, carousels, accordions, tooltips, alerts and popovers can now be easily edited through drag & drop and properties. Page -> Refresh or Page -> Reload are usually required to activate changes related to Javascript.
+
+#### Choosing the framework
+
+If Bootstrap or Foundation are not properly auto-detected when you open a page use Page -> Manage frameworks to manually select which framework to use. HTML5 framework should be always enabled.
+
+#### Formated HTML output
+
+Due to an embarrassing bug in 1.09 release generated HTML code was sometimes not properly formatted - everything was in a single long line. This is fixed now and HTML output is properly beautified.
+
+#### Save files in trial version
+
+Trial version is fully-featured now and you can open and save your files directly. It is still only 3 days. We know that it is not much and we are considering extending it. We hope you understand that we have to take care of our conversion rate because that's what fuels Pinegrow development. Btw. if your trial already expired you'll get an extra day to try new things out.
+
+#### Shift + Click
+
+Shift + Click is a shortcut to test clicks. It is very useful when you need to open a dropdown button or switch slides in carousel. Instead of checking Test clicks in top bar, clicking and then unchecking it again, just predd SHIFT when you want to test a click.
+
+So much for now. We have lots of improvements cooking in the pot, including keyboard shortcuts, UI redesign and more.
+
 ### Version 1.09
 
 * Up to now framework CSS files were ignored (for example bootstrap.css for Bootstrap) and were not shown in the CSS tab. The reason for that is that usually there is no need to edit these files directly. Now these CSS files are shown in the CSS tab but are disabled. When you enable such CSS file (by clicking on x icon or on its name) you can edit it just like other CSS files. Note that, since these files are usually big, this will have performance implications.
