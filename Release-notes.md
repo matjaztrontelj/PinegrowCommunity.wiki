@@ -1,3 +1,16 @@
+### Version 1.103
+
+Now we have a couple of useful keyboard shortcuts and more to come in the future:
+
+* **CMD + S** - Save file
+* **CMD + SHIFT + S** - Save file as
+* **ALT + S** - Save all changed files
+* **CMD + X** - Close the selected page
+* **CMD + R** - Remember project
+* **BACKSPACE** - Delete selected element
+* **D** - Duplicate selected element
+* **C** - Edit code of the selected element (press ESC to quickly close the edit code window)
+
 ### Version 1.10
 
 This release has lots of new features, improvements and bug fixes:
