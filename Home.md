@@ -1,13 +1,3 @@
-### Release Notes
-
-* [Version 1.10](Release-notes), 14. Mar 2014
-* [Version 1.09](Release-notes), 17. Feb 2014
-* [Version 1.082](Release-notes), 11. Feb 2014
-
-### Working with Javascript
-
-[How to edit pages with JavaScript that modifies DOM](Working-with-JavaScript)
-
 ### Pinegrow Plugins
 
 Plugin types:
@@ -25,3 +15,17 @@ Check out [960 Grid plugin](https://github.com/matjaztrontelj/Pinegrow960Grid). 
 #### Debugging plugins
 
 Open Chrome **Developers tools** in File menu.
+
+Best way to do it on Windows (or unpack app content on Mac):
+
+* open package.json and change toolbar to true
+* edit edit.html and include your plugin JS file there in section where other frameworks are loaded. Before doing that unload your plugin through Plugin manager in PG. Otherwise two copies will be loaded.
+* use the top right reload icon to reload the app after making changes.
+
+#### More about plugins
+
+[Introduction to plugin API](https://github.com/matjaztrontelj/PinegrowCommunity/wiki/Short-intro-to-plugin-API)
+
+#### Examples
+
+Check out frameworks folder in Pinegrow installations. Framework files are not minimised.
