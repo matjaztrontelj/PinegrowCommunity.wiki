@@ -1,6 +1,6 @@
 ##Creating online course about how to build WordPress themes with Pinegrow
 
-Pinegrow Web Editor is our desktop app for Mac, Windows and Linux that lets web developers and designers work with HTML and CSS visually. Pinegrow also has a WordPress theme builder that is used to convert static HTML pages into WordPress themes. WordPress themes can also be build from scratch.
+[Pinegrow Web Editor](http://pinegrow.com) is our desktop app for Mac, Windows and Linux that lets web developers and designers work with HTML and CSS visually. Pinegrow also has a WordPress theme builder that is used to convert static HTML pages into WordPress themes. WordPress themes can also be build from scratch.
 
 Check it out here:
 http://pinegrow.com/wordpress-theme-builder.html
