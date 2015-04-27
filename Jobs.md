@@ -1,4 +1,6 @@
-##Creating online course about how to build WordPress themes with Pinegrow
+**We're looking for people who'll work with us on creating online courses about web development & Pinegrow:**
+
+##1. Creating online course about how to build WordPress themes with Pinegrow
 
 [Pinegrow Web Editor](http://pinegrow.com) is our desktop app for Mac, Windows and Linux that lets web developers and designers work with HTML and CSS visually. Pinegrow also has a WordPress theme builder that is used to convert static HTML pages into WordPress themes. WordPress themes can also be build from scratch.
 
