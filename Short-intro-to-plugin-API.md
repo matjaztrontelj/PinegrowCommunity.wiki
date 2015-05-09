@@ -180,3 +180,10 @@ Property types:
 ## Calling external services
 
 Use jQuery ajax, it works cross-origin.
+
+## Learn more, take a look at examples
+
+* https://github.com/matjaztrontelj/Pinegrow960Grid
+* https://github.com/MhdAljuboori/MaterializePinegrowPlugin
+* http://pinegrow.com/docs/guides/kelvin-pine/index.html
+* everything in frameworks folder of Pinegrow installation
